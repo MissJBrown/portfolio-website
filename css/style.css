@@ -244,3 +244,40 @@ main {
 .interests li {
     margin-bottom: 12px;
 }
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 80px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #94A3B8;
+    font-size: 0.9rem;
+}
+.skills-intro {
+    margin-bottom: 50px;
+}
+
+.skills-intro h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.skills-intro p {
+    line-height: 1.8;
+}
+
+.skill-category {
+    margin-bottom: 45px;
+}
+
+.skill-category h2 {
+    color: #7c5cff;
+    margin-bottom: 15px;
+}
+
+.skill-category ul {
+    padding-left: 20px;
+}
+
+.skill-category li {
+    margin-bottom: 10px;
+}
