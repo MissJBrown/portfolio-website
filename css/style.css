@@ -204,3 +204,43 @@ nav a:hover{
     }
 
 }
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.about-section,
+.education,
+.interests,
+.goals {
+    margin-bottom: 60px;
+}
+
+.about-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.about-section p,
+.goals p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.education h2,
+.interests h2,
+.goals h2 {
+    margin-bottom: 20px;
+    color: #7c5cff;
+}
+
+.education ul,
+.interests ul {
+    padding-left: 20px;
+}
+
+.education li,
+.interests li {
+    margin-bottom: 12px;
+}
