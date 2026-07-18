@@ -80,7 +80,7 @@ I'm continuously building projects to strengthen my skills and prepare for a car
 
 **GitHub:** https://github.com/MissJBrown
 
-**LinkedIn:** https://www.linkedin.com/in/jenifer-brown-0a13b424b/
+**LinkedIn:** www.linkedin.com/in/jenifer-brown-0a13b424b
 
 ---
 
