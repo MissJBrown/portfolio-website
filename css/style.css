@@ -281,3 +281,51 @@ footer {
 .skill-category li {
     margin-bottom: 10px;
 }
+.projects-intro{
+    margin-bottom:50px;
+}
+
+.projects-intro h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.projects-intro p{
+    line-height:1.8;
+}
+
+.project-card{
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:16px;
+
+    padding:30px;
+
+    margin-bottom:35px;
+
+    transition:.3s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.project-card h2{
+
+    color:#7c5cff;
+
+    margin-bottom:15px;
+
+}
+
+.project-card h3{
+
+    margin-top:20px;
+
+}
