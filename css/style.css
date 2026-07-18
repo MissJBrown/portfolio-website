@@ -329,3 +329,45 @@ footer {
     margin-top:20px;
 
 }
+.certificates-intro{
+    margin-bottom:50px;
+}
+
+.certificates-intro h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.certificates-intro p{
+    line-height:1.8;
+}
+
+.certificate-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    transition:.3s;
+
+}
+
+.certificate-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.certificate-card h2{
+
+    color:#38BDF8;
+
+    margin-bottom:15px;
+
+}
