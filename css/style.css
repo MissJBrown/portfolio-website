@@ -14,6 +14,16 @@ body{
 
 }
 
+.container{
+
+    width:min(1100px,90%);
+
+    margin:0 auto;
+
+    padding:60px 0;
+
+}
+
 header{
 
     width:100%;
@@ -367,6 +377,48 @@ footer {
 .certificate-card h2{
 
     color:#38BDF8;
+
+    margin-bottom:15px;
+
+}
+.contact-intro{
+    margin-bottom:50px;
+}
+
+.contact-intro h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.contact-intro p{
+    line-height:1.8;
+}
+
+.contact-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.contact-card h2{
+
+    color:#8B5CF6;
 
     margin-bottom:15px;
 
